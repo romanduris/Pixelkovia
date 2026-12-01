@@ -1,5 +1,6 @@
 // Cloudflare Pages advanced mode. Every request crosses this authorization boundary.
 // PUBLIC_FILES and PRIVATE_FILES are generated from the exact build inventories.
+import {META_PIXEL_CSP} from './meta-gateway-policy.mjs';
 const notFound=()=>new Response('Stránka sa nenašla.',{status:404,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store'}});
 const redirect=path=>new Response(null,{status:303,headers:{Location:path,'Cache-Control':'no-store'}});
 const csp=nonce=>`default-src 'self'; script-src 'self'${nonce?` 'nonce-${nonce}'`:''} https://js.stripe.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.stripe.com; connect-src 'self' https://*.stripe.com; frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self' https://*.stripe.com`;
@@ -57,7 +58,7 @@ export default {async fetch(request,env){
     if(!normalized)return notFound();
     const target=new URL(request.url);target.pathname=normalized.endsWith('.html')?normalized==='/index.html'?'/':normalized.slice(0,-5):normalized;
     const response=secured(await env.ASSETS.fetch(new Request(target,request)));
-    if(normalized==='/assets/meta-pixel.html'){response.headers.set('Content-Security-Policy',"default-src 'none'; script-src 'self' https://connect.facebook.net; img-src https://www.facebook.com; connect-src 'self' https://connect.facebook.net https://www.facebook.com; frame-ancestors 'self'; base-uri 'none'; form-action 'none'; object-src 'none'");response.headers.set('X-Robots-Tag','noindex, nofollow');}
+    if(normalized==='/assets/meta-pixel.html'){response.headers.set('Content-Security-Policy',META_PIXEL_CSP);response.headers.set('X-Robots-Tag','noindex, nofollow');}
     return response;
   }catch{return new Response('Stránku sa teraz nepodarilo načítať. Skúste to znova.',{status:503,headers:{'Cache-Control':'no-store'}});}
 }};

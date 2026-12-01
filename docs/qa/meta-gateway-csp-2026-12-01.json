@@ -1,0 +1,139 @@
+{
+  "phase": "Meta gateway CSP phase 1",
+  "recordedAt": "2026-12-01T10:42:34.769Z",
+  "productionDeployed": false,
+  "scope": {
+    "runtimeFiles": [
+      "funnel/gateway.mjs",
+      "funnel/meta-gateway-policy.mjs"
+    ],
+    "change": "Two exact HTTPS connect-src origins in the isolated Pixel iframe only"
+  },
+  "ownershipEvidence": {
+    "pixelOwnerVerifiedByMetaApi": true,
+    "ownerAttestation": {
+      "date": "2026-12-01",
+      "statement": "Gateway is managed through Meta"
+    },
+    "cloudAccountOwnershipIndependentlyVerified": false
+  },
+  "liveReadOnlyDiagnostics": {
+    "recordedAt": "2026-12-01T10:41:42.665Z",
+    "readOnly": true,
+    "pixelId": "1120983200688486",
+    "endpoints": [
+      {
+        "primary": "https://c0-6fa785b9720f4f63a070b585fe6b7723.ecs.us-east-2.on.aws",
+        "fallback": "https://cvw425zxroht.cloud.run",
+        "alwaysRetry": true,
+        "enrichmentDisabled": true
+      }
+    ],
+    "publicConfiguration": {
+      "sha256": "42b55908b77f73fd49be0627544da063ef0c4986715391e4bf4bfb5c1ab0d12d",
+      "openBridgePluginLoaded": true,
+      "pixelOptedIn": true
+    },
+    "configuredOriginsMatchAllowlist": true,
+    "production": {
+      "httpStatus": 200,
+      "connectSources": [
+        "'self'",
+        "https://connect.facebook.net",
+        "https://www.facebook.com"
+      ],
+      "gatewayOriginsAllowed": []
+    },
+    "proposedConnectSources": [
+      "'self'",
+      "https://connect.facebook.net",
+      "https://www.facebook.com",
+      "https://c0-6fa785b9720f4f63a070b585fe6b7723.ecs.us-east-2.on.aws",
+      "https://cvw425zxroht.cloud.run"
+    ],
+    "ownership": {
+      "metaPixelBusiness": {
+        "id": "1152036633915736",
+        "name": "Pixelkovia | Rodinná dobrodružná hra"
+      },
+      "cloudAccountOwner": "Not verified by cloud credentials; owner confirmed Meta-managed gateway on 2026-12-01."
+    },
+    "endToEnd": {
+      "verified": false,
+      "reason": "No correlated gateway receipt / Meta Test Events evidence. This command sends no events."
+    },
+    "metaOwnerRead": {
+      "httpStatus": 200
+    },
+    "metaGatewayRegistry": {
+      "httpStatus": 200,
+      "visibleConfigurations": 0,
+      "note": "An empty list does not disprove the public Pixel configuration or grant gateway log access."
+    },
+    "metaEventStats": {
+      "httpStatus": 400,
+      "error": {
+        "code": 100,
+        "type": "OAuthException"
+      },
+      "note": "Readable aggregate statistics alone do not prove receipt of a correlated test event."
+    }
+  },
+  "localVerification": {
+    "staticBuild": "PASS",
+    "backendDryRun": "PASS",
+    "assetAuthorizationInventory": "PASS",
+    "nodeTests": {
+      "passed": 15,
+      "failed": 0,
+      "command": "node --test tests/meta-gateway-policy.test.mjs admin/tests/privacy-meta.test.mjs admin/tests/visit-diagnostics.test.mjs"
+    },
+    "fixtureBrowser": {
+      "mode": "fixture-sdk-with-intercepted-gateway",
+      "enforcedCsp": true,
+      "previousCspBlockedBoth": true,
+      "primaryAndFallbackReached": true,
+      "liveEventsSent": 0,
+      "liveReceiverVerified": false,
+      "consentCases": [
+        "before-choice",
+        "rejected",
+        "analytics-only",
+        "marketing-only",
+        "withdrawn"
+      ],
+      "checkoutSecretsExcluded": true,
+      "unrelatedOriginsBlocked": true
+    },
+    "realSdkBrowser": {
+      "mode": "real-meta-sdk-with-intercepted-gateway",
+      "enforcedCsp": true,
+      "previousCspBlockedBoth": true,
+      "primaryAndFallbackReached": true,
+      "liveEventsSent": 0,
+      "liveReceiverVerified": false,
+      "consentCases": [
+        "before-choice",
+        "rejected",
+        "analytics-only",
+        "marketing-only",
+        "withdrawn"
+      ],
+      "checkoutSecretsExcluded": true,
+      "unrelatedOriginsBlocked": true
+    },
+    "existingChromiumConsentSuite": "PASS"
+  },
+  "sdkFixture": {
+    "sdkSha256": "a7f5ba25376d266859cb23a855f58fc451cf650999d886871fe38ba4c3934629",
+    "configSha256": "42b55908b77f73fd49be0627544da063ef0c4986715391e4bf4bfb5c1ab0d12d",
+    "source": "Public connect.facebook.net SDK and configuration for Pixel 1120983200688486; captured read-only"
+  },
+  "outstanding": {
+    "metaTestEvents": "INCOMPLETE",
+    "gatewayReceiptLogs": "INCOMPLETE",
+    "reason": "Meta Pixel Stats HTTP 400 / OAuthException code 100 (Permission Denied); no cloud/log credentials available. Public configuration plus owner confirmation establishes configured gateway association, not receipt.",
+    "physicalMobileBrowsers": "Not tested in this phase",
+    "furtherChanges": "PageView context, mobile performance and Purchase delivery reliability are deferred to separate changes"
+  }
+}
