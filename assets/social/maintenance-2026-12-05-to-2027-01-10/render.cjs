@@ -105,13 +105,13 @@ async function board(items,format){
 
 async function documents(config){
   let md='# Pixelkovia · udržiavacia kampaň\n\n5. 12. 2026 – 10. 1. 2027 · 10 príspevkov + 10 Stories. **Pripravené na kontrolu; nič nebolo publikované ani naplánované.**\n\nVšetky časy sú v pásme **Europe/Bratislava (CET)**. Ide o návrh času pre rodinné publikum, nie údaj odvodený zo štatistík účtu. Feed: 1080 × 1350 PNG. Story: 1080 × 1920 PNG; každá má samostatne generovanú kompozíciu.\n\nText v poli Facebook alebo Instagram je hotový na skopírovanie. URL v instagramovom popise nie je klikateľná; ak je v profile nastavený správny odkaz, možno doplniť „Odkaz nájdete aj v BIO.“ Stories používajú skutočnú odkazovú nálepku vloženú až v editore platformy, s cieľom https://pixelkovia.rodulab.com/ a názvom „Pozrieť Pixelkoviu“. Odporúčané miesto nálepky: x = 270, y = 1500, 540 × 120 px. Krátke Story texty sú voliteľné a nie sú napevno v obrázku.\n\nScény sú AI generované ilustračné fotografie, nie zábery skutočných zákazníkov. Papiere a obrazovky sú ilustračné rekvizity, nie ukážky konkrétnych úloh ani presné herné rozhranie. Ukrytie medzi knihami či pri nábytku je inšpirácia, pri hraní sa riaďte rodičovským návodom. Použití maskoti sú pôvodné schválené súbory. Vianočné príspevky neponúkajú darčekový poukaz ani fyzické balenie hry.\n\n';
-  let csv='Dátum;Čas;Časové pásmo;Feed;Story;Facebook;Instagram;Story text;Odkaz\r\n';
+  let csv='Dátum;Čas;Časové pásmo;Feed;Story;Facebook;Instagram;Story text;Odkaz\n';
   const q=s=>'"'+String(s).replaceAll('"','""')+'"';
   for(const item of config.items){
     const base=`${item.date}_${item.slug}`,url=config.destination;
     const copy=item.copy+'\n\n'+url;
     md+=`## ${dayLabel(item.date)} · ${item.time}\n\n- Feed: [${base}_feed.png](${base}_feed.png)\n- Story: [${base}_story.png](${base}_story.png)\n- Slogan na obrázku: „${item.headline.join(' ')}“\n\n**Facebook**\n\n${copy}\n\n**Instagram**\n\n${copy}\n\n**Story (voliteľný krátky text)**\n\n${item.story}\n\nOdkazová nálepka: **Pozrieť Pixelkoviu** → ${url}\n\n`;
-    csv+=[item.date,item.time,config.timezone,base+'_feed.png',base+'_story.png',copy,copy,item.story,url].map(q).join(';')+'\r\n';
+    csv+=[item.date,item.time,config.timezone,base+'_feed.png',base+'_story.png',copy,copy,item.story,url].map(q).join(';')+'\n';
   }
   md+='## Kontrolný prehľad\n\n![Všetkých 10 príspevkov](PREHLAD-10-PRISPEVKOV.jpg)\n\n![Všetkých 10 Stories](PREHLAD-10-STORIES.jpg)\n\n[Otvoriť párový prehľad feed + Story](OTVORIT-NAHLAD.html). CSV je pracovný prehľad na manuálne plánovanie; nejde o garantovaný importný formát Meta Business Suite.\n';
   await fs.writeFile(path.join(out,'SOCIAL_POSTS_2026-12_2027-01.md'),md);
@@ -125,7 +125,7 @@ async function main(){
   for(const dir of ['editable','previews','sources/brand','sources/fonts'])await fs.mkdir(path.join(out,dir),{recursive:true});
   for(const file of mascotPaths)await fs.copyFile(path.join(root,file),path.join(out,'sources/brand',path.basename(file)));
   for(const [,file]of fontPaths)await fs.copyFile(path.join(root,file),path.join(out,'sources/fonts',path.basename(file)));
-  for(const file of ['assets/social/facebook/sources/fonts/OFL-Manrope.txt','assets/social/facebook/sources/fonts/OFL-DM-Sans.txt','assets/fonts/OFL-Caveat.txt'])await fs.copyFile(path.join(root,file),path.join(out,'sources/fonts',path.basename(file)));
+  for(const file of ['assets/social/facebook/sources/fonts/OFL-Manrope.txt','assets/social/facebook/sources/fonts/OFL-DM-Sans.txt','assets/fonts/OFL-Caveat.txt'])await fs.writeFile(path.join(out,'sources/fonts',path.basename(file)),(await fs.readFile(path.join(root,file),'utf8')).replace(/[ \t]+$/gm,''));
   const config=JSON.parse(await fs.readFile(path.join(out,'campaign.json'),'utf8'));
   let fontCss='';const fonts=[];
   for(const [family,file,weight]of fontPaths){const b=await fs.readFile(path.join(root,file));fontCss+=`@font-face{font-family:'${family}';src:url(${uri(b,'font/ttf')}) format('truetype');font-weight:${weight}}`;fonts.push({family,file,sha256:hash(b)});}
