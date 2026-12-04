@@ -1,0 +1,78 @@
+{
+  "timezone": "Europe/Bratislava",
+  "destination": "https://pixelkovia.rodulab.com/",
+  "publication": false,
+  "generationMode": "built-in image_gen",
+  "items": [
+    {
+      "date": "2026-12-05", "time": "18:30", "slug": "rodinny-vecer", "headline": ["Dnes večer", "pátrame spolu."],
+      "copy": "Čaj na stole, papierové indície pred vami a prvé spoločné „aha!“ 🧩 S Pixelkoviou sa aj obyčajný večer doma môže zmeniť na malé rodinné dobrodružstvo. Kto u vás zbadá stopu ako prvý?",
+      "story": "Dnešný plán? Rodinné pátranie. 🧩",
+      "feedScene": "5 December family evening. Mother, father, daughter age 8 and son age 11 jointly puzzling over partially obscured paper clues at a wooden dining table. One phone on a stand beside them shows a blue atmospheric story illustration. Medium-wide diagonal viewpoint from end of table; warm joyful concentration, all faces visible, family clustered across center, physical paper is the main focus.",
+      "storyScene": "5 December family evening, independently photographed new vertical scene. View from behind the seated mother at the near right corner of a round table toward father and two children leaning together over an obscured paper clue. One phone on a low stand near the lamp gives a blue illustrated story glow. Strong diagonal from child's pointing hand in lower middle to smiling family faces in upper middle. Tall blue evening window and amber pendant lamp establish a generous vertical room. Avoid copying the wide feed viewpoint."
+    },
+    {
+      "date": "2026-12-09", "time": "19:30", "slug": "ako-to-funguje", "headline": ["Pripraviť. Ukryť.", "Dobrodružstvo!"],
+      "copy": "Najprv rodič pripraví a ukryje papierové indície. Potom sa pustíte do pátrania a príbeh v mobile vás bude sprevádzať ďalej. 📄📱 Známy byt zrazu ukrýva celkom nové dobrodružstvo.",
+      "story": "Rodič pripraví stopy. Rodina objavuje spolu.",
+      "feedScene": "9 December how preparation works. Honest single moment in ordinary apartment: mother close to left foreground tucks a folded ivory paper clue behind a sofa cushion while father and two children in middle background begin their adventure, looking together at a phone father holds low between them. Mother smiling discreetly toward them. Clear separation preparation and discovery in depth, not split-screen. Generic folded sheet, no actual game hideout claim. Wide slightly elevated composition, ochre cushion, navy sofa, mint knit throw.",
+      "storyScene": "9 December preparation, NEW vertical staged photograph. Father at a narrow console in the middle of a tall hallway carefully slides a folded paper clue into an open decorative basket. Through the open doorway behind him mother and two children stand close together beginning the mobile story on one phone. Full believable apartment depth, paper foreground priority, vertical doorway composition, no split panels. Different camera and hiding prop than feed."
+    },
+    {
+      "date": "2026-12-13", "time": "17:30", "slug": "spolocny-zazitok", "headline": ["Máme stopu!"],
+      "copy": "Ten pohľad, keď sa podarí objaviť ďalšiu indíciu! ✨ Jeden si niečo všimne, druhý dostane nápad a zrazu pátra celá rodina. Aj také chvíle patria k Pixelkovii.",
+      "story": "Najlepšie „aha!“ je to spoločné. ✨",
+      "feedScene": "13 December shared discovery. Daughter and son excitedly discover a folded paper clue beside a potted plant on a low side table, father crouches right alongside them and points in delight. Mother behind them warmly participates holding one phone with a blue story illustration, away from children's faces. Eye-level close-medium candid, joyful restrained real expressions, movement from left clue to right parent's face, ordinary apartment. Clue only blank reverse visible.",
+      "storyScene": "13 December discovery, independently composed tall photograph. Low camera from beside the navy sofa looking upward gently: boy lifts a blank-backed folded clue he just found near a side basket, daughter and mother kneel together reacting with happy surprise at center. Father seated behind holds one phone low, watching family not screen. Tall shelves and a warm standing lamp lead upward. Emotionally intimate vertical triangle of three faces, different viewpoint and discovery prop from feed."
+    },
+    {
+      "date": "2026-12-17", "time": "19:30", "slug": "darcek-zazitok", "headline": ["Najkrajší plán?", "Byť spolu."],
+      "copy": "Popri chystaní Vianoc si nechajme aj chvíľu na seba. 🎄 Pár papierových indícií, príbeh v mobile a spoločné pátranie po byte. Pixelkovia je malý plán na veľký rodinný večer.",
+      "story": "Medzi vianočnými prípravami: chvíľa pre nás. 🎄",
+      "feedScene": "17 December gift of shared time, subtle Christmas. Family of four in warm knitwear close around a small coffee table, mother and daughter share a knowing smile while father helps son examine a partially covered paper clue. One smartphone on side shows only blue atmospheric illustration. Soft out-of-focus Christmas lights and a tiny evergreen branch, restrained festive styling. No gift voucher, no gift card, no product box or physical game packaging, no sale graphics. Intimate medium crop, cozy natural photographic amber-navy scene.",
+      "storyScene": "17 December shared time, fresh vertical scene. View through an open living-room doorway with soft fairy lights above: mother and two children on rug working jointly over folded paper clues, father joins with a tray of mugs and shared phone already set on low table. Full family interaction and small Christmas tree far side, understated holiday atmosphere. Vertical layers of cozy room and rug, no wrapped product or voucher. Different setting and gestures than feed."
+    },
+    {
+      "date": "2026-12-21", "time": "18:30", "slug": "vianocne-dobrodruzstvo", "headline": ["Pod stromčekom", "čaká dobrodružstvo."],
+      "copy": "Stromček svieti a v obývačke sa hľadá ďalšia stopa. 🎄 K sviatočnej pohode môže patriť aj spoločná záhada. Pripravte si Pixelkoviu na večer, keď budete mať chuť hrať všetci spolu.",
+      "story": "Sviatočná obývačka. Nové spoločné dobrodružstvo.",
+      "feedScene": "21 December Christmas adventure in living room. Wide premium environmental family photograph: decorated Christmas tree at left with warm white lights, mother and father plus two children play on rug around low oak coffee table with paper clues partly covered by hands, one phone in tabletop stand shows dark blue illustration. Father helps daughter while mother and boy compare folded papers, all involved. Navy sofa, amber lamp, tasteful human home, no fantasy game room, no physical branded product boxes. Cozy, lively, overhead room light off.",
+      "storyScene": "21 December Christmas adventure, own vertical composition. Near floor camera beside softly blurred tree branches at right foreground, focus on mother and daughter kneeling at low table while son reaches a blank-backed folded clue toward father seated nearby. One phone rests on table in center with abstract blue story image. Tall lit Christmas tree rises through upper left room with calm navy wall reserved for native typography. Clear different camera angle and family pose from feed."
+    },
+    {
+      "date": "2026-12-26", "time": "16:30", "slug": "po-vianociach", "headline": ["Darčeky rozbalené.", "Záhada čaká."],
+      "copy": "Darčeky sú rozbalené. Čo tak rozbaliť ešte jednu záhadu? 🧩 S Pixelkoviou sa sviatočné popoludnie môže zmeniť na pátranie po celom byte. A do tímu patrí aj mama s otcom.",
+      "story": "Po rozbaľovaní prichádza pátranie. 🧩",
+      "feedScene": "26 December after Christmas. Open unbranded presents and ribbon near tree at left lower foreground, family of four actively searching for clues in cozy living room. Mother and boy examine a folded blank-backed clue beside armchair, father and girl join leaning in with delighted curiosity. Single phone on nearby side table displays only blue abstract story image. Joyful natural family participation, gift wrapping only in background/edge, no gift card or game product package. Medium-wide candid from sofa side.",
+      "storyScene": "26 December post-Christmas, a new vertical photograph. Girl finds blank-backed paper clue next to a basket of unpacked books while father kneels beside and mother and boy lean together from sofa behind. Open wrapping paper at bottom edge, decorated tree high in background; a shared phone on side table remains visible but secondary. Tall composition emphasizes physical search and connection, lively candid expressive hands. Different search spot and camera height than feed."
+    },
+    {
+      "date": "2026-12-30", "time": "18:30", "slug": "papier-a-mobil", "headline": ["Papierové stopy.", "Spoločný príbeh."],
+      "copy": "Papierové indície zamestnajú ruky aj hlavy. Mobil k nim pridá príbeh a ďalší krok dobrodružstva. 📄📱 V Pixelkovii sa hľadá po byte, premýšľa nahlas a rieši spolu.",
+      "story": "Papier + mobil + rodinný tím.",
+      "feedScene": "30 December paper and mobile detail. Premium editorial overhead flatlay close photograph of family hands around wooden table: two children's hands and one parent's hand cooperatively point toward a PARTIALLY FOLDED paper puzzle whose only visible markings are three decorative circles and disconnected dashes; no complete problem, code, instruction or solution. One smartphone beside paper displays only dark navy story illustration and small cloud-shaped graphic without lettering, subtle glow. Pencil and cream knit sleeves, tactile oak grain, no faces required. Slight diagonal arrangement, upper area a continuous dark navy textile for typography. Photograph fills frame, not product UI mockup.",
+      "storyScene": "30 December paper and mobile, independently shot vertical over-shoulder closeup. Camera over parent's shoulder down toward two children close together at a table; their hands point to a partially folded ivory clue in lower middle, phone held by adult at middle right angled toward family shows blue abstract story illustration, no UI text. Upper middle contains a little daughter's thoughtful profile and son's shared smile, physical clue main focus. Tall depth sequence shoulder-hands-paper, different from feed flatlay. Abstract decorative ink only on obscured paper."
+    },
+    {
+      "date": "2027-01-03", "time": "17:30", "slug": "novy-rok", "headline": ["Nový rok.", "Nové spoločné aha!"],
+      "copy": "Do nového roka si prajeme aj obyčajné večery, na ktoré sa dobre spomína. ❄️ Teplé ponožky, rodina pokope a jedna spoločná záhada. Pixelkovia môže byť vaším najbližším plánom na doma.",
+      "story": "Nový rok začíname spolu. ❄️",
+      "feedScene": "3 January quiet winter family evening. Calm mother father and two children seated close on navy sofa under a cream knit blanket, coffee table with partially concealed ivory paper clues, father and daughter thinking together while mother helps boy. Single phone with blue story illustration rests low on table. Snow outside window, amber reading lamp, NO Christmas tree or New Year numbers. Intimate side view, comfortable ordinary apartment, uncluttered composition, cinematic warm/cool natural balance.",
+      "storyScene": "3 January calm winter, new tall photograph. Looking from snowy window toward family grouped at round dining table in distance but large enough faces; mother at near end reads a folded blank-backed paper clue with boy, father and daughter lean in together across table. One shared phone on stand at center low. Tall blue twilight window at left, pendant warm light and knitted textures; focus central family, no Christmas props, no numbers. Different table-based camera and blocking than feed sofa scene."
+    },
+    {
+      "date": "2027-01-07", "time": "19:30", "slug": "tajna-indicia", "headline": ["Čo sa skrýva", "medzi knihami?"],
+      "copy": "Medzi knihami dnes možno čaká viac než ďalší príbeh. 📚 Stačí malá papierová stopa a pátranie môže pokračovať. V Pixelkovii premeníte známe zákutia bytu na súčasť spoločného dobrodružstva.",
+      "story": "Pozri sa bližšie. Možno je tam stopa. 📚",
+      "feedScene": "7 January clue hidden among books. Daughter age 9 discovers a folded ivory blank-backed paper clue placed loosely between unlabelled books at a reachable low oak bookshelf. Father crouches next to her engaged and smiling, son nearby peering excitedly. Mother partly visible behind holding shared phone at waist with blue story illustration. No child alone on phone. Warm bookshelf detail, eye-level discovery, paper prominent, no legible book titles, no actual game clue or code. Not climbing furniture.",
+      "storyScene": "7 January book clue, independently composed vertical image. View from the side of a tall oak bookcase: boy reaches only to chest-height shelf and gently extracts a blank-backed folded ivory clue between books. Mother kneels right beside him pointing, daughter leans in at near side; father in background with single phone low in hand. Vertical line of books leads from their hands to joyful faces in middle canvas, warm table lamp and navy wall upper. No readable book lettering, no dangerous climbing, different child and viewpoint from feed."
+    },
+    {
+      "date": "2027-01-10", "time": "17:30", "slug": "rodina-v-hre", "headline": ["Najlepší tím?", "Ten váš."],
+      "copy": "Každý si všimne niečo iné. A práve preto je rodinný tím taký dobrý. 💛 V Pixelkovii na vás čakajú papierové indície, príbeh v mobile a spoločné pátranie. Kedy si zahráte vy?",
+      "story": "Váš domov. Váš tím. Pixelkovia. 💛",
+      "feedScene": "10 January strong campaign closing family hero. Happy mother father daughter and son gathered at wooden table in ordinary navy-and-amber apartment, celebrating a shared small discovery, natural smiling eye contact with one another not with viewer. Paper clues under their hands, single phone showing only blue atmospheric story illustration. Premium coherent medium wide hero image with slightly more vibrant mint and amber light accents. Leave some clear tabletop foreground for exact approved character artwork that will be added later, DO NOT generate any mascots. Family remains primary, not characters. No complete paper puzzle visible.",
+      "storyScene": "10 January closing hero, genuinely different vertical composition. Slightly elevated three-quarter camera: mother and boy on rug beside low oak table, father and daughter on sofa lean down to share a delighted discovery over folded paper clues. One phone at table side with abstract blue story picture. Strong rising diagonal of smiling faces across central vertical scene; warm pendant, navy background, mint throw. Leave uncluttered tabletop lower middle for exact approved character artwork to be composed later, no generated mascots. Strong warm family emotion without staged commercial grin."
+    }
+  ]
+}

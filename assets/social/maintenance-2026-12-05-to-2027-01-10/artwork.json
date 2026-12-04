@@ -1,0 +1,1227 @@
+{
+  "mode": "built-in image_gen + original brand assets and editable native typography",
+  "publication": false,
+  "scheduled": false,
+  "destination": "https://pixelkovia.rodulab.com/",
+  "fonts": [
+    {
+      "family": "Manrope",
+      "file": "assets/social/facebook/sources/fonts/Manrope-ExtraBold.ttf",
+      "sha256": "a8291b05b2732801abdbbb6d06866c57431c3b990638462423e692151b5e0895"
+    },
+    {
+      "family": "DM Sans",
+      "file": "assets/social/facebook/sources/fonts/DM-Sans-Medium.ttf",
+      "sha256": "376427b5322148d8de1e03f263bcca4935a2d60ba71d9f94f4947ab664c711ae"
+    },
+    {
+      "family": "Caveat",
+      "file": "assets/fonts/Caveat.ttf",
+      "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+    }
+  ],
+  "exports": [
+    {
+      "date": "2026-12-05",
+      "format": "feed",
+      "file": "2026-12-05_rodinny-vecer_feed.png",
+      "editable": "editable/2026-12-05_rodinny-vecer_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3286732,
+      "sha256": "e06244de822aed7bc5e2199708994d71128e851a9b7a2089c569edbcbac82f2d",
+      "source": {
+        "file": "sources/2026-12-05_rodinny-vecer_feed.png",
+        "sha256": "a34c2e1f17f47ccf8b1b9426fa06c4928918bef095dc0542eeb0ac247ee52993",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Dnes večer",
+          "x": 81,
+          "y": 139,
+          "width": 380,
+          "height": 57,
+          "size": 71
+        },
+        {
+          "text": "pátrame spolu.",
+          "x": 78,
+          "y": 234,
+          "width": 344,
+          "height": 59,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2026-12-05",
+      "format": "story",
+      "file": "2026-12-05_rodinny-vecer_story.png",
+      "editable": "editable/2026-12-05_rodinny-vecer_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4710196,
+      "sha256": "088a6b59a6637038c69351388973bd2e641817e9da6c8d21a6a58faad11d16c1",
+      "source": {
+        "file": "sources/2026-12-05_rodinny-vecer_story.png",
+        "sha256": "d4010aca2578252b22702c272965a6c9ffaed3a05519f37029a835a515408879",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Dnes večer",
+          "x": 81,
+          "y": 389,
+          "width": 380,
+          "height": 57,
+          "size": 71
+        },
+        {
+          "text": "pátrame spolu.",
+          "x": 78,
+          "y": 485,
+          "width": 344,
+          "height": 59,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "format": "feed",
+      "file": "2026-12-09_ako-to-funguje_feed.png",
+      "editable": "editable/2026-12-09_ako-to-funguje_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3382229,
+      "sha256": "a0385f8e9899c221908fd52482ff37c1e2dfb6d211a8ff80c8c39d5a6bb72b7a",
+      "source": {
+        "file": "sources/2026-12-09_ako-to-funguje_feed.png",
+        "sha256": "d9a3ec36b1e174dae71ed96bccf22fce84156979cf478d7bf353a24a8f0e3e87",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Pripraviť. Ukryť.",
+          "x": 81,
+          "y": 133,
+          "width": 544,
+          "height": 79,
+          "size": 71
+        },
+        {
+          "text": "Dobrodružstvo!",
+          "x": 81,
+          "y": 225,
+          "width": 370,
+          "height": 59,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2026-12-09",
+      "format": "story",
+      "file": "2026-12-09_ako-to-funguje_story.png",
+      "editable": "editable/2026-12-09_ako-to-funguje_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4546420,
+      "sha256": "8be8e8774c39dff4d76e38d3dcc8f26844c70a3a9a643da7ae7317d5cd9cbf15",
+      "source": {
+        "file": "sources/2026-12-09_ako-to-funguje_story.png",
+        "sha256": "2a46038ce1667d85c2ccbc8df0751bf0aab8ea2d6567ab3178dddeff24e852a9",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Pripraviť. Ukryť.",
+          "x": 81,
+          "y": 383,
+          "width": 544,
+          "height": 79,
+          "size": 71
+        },
+        {
+          "text": "Dobrodružstvo!",
+          "x": 81,
+          "y": 476,
+          "width": 370,
+          "height": 59,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "format": "feed",
+      "file": "2026-12-13_spolocny-zazitok_feed.png",
+      "editable": "editable/2026-12-13_spolocny-zazitok_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3295515,
+      "sha256": "ea2c8cfb6c6d469451d9215723aec831f89169470fdc5bedfd638af17b1486e4",
+      "source": {
+        "file": "sources/2026-12-13_spolocny-zazitok_feed.png",
+        "sha256": "7acdb5c52459ff129fe2f52337541b2d543bec096da36c246eb297d223d0129f",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Máme stopu!",
+          "x": 81,
+          "y": 151,
+          "width": 521,
+          "height": 89,
+          "size": 84
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2026-12-13",
+      "format": "story",
+      "file": "2026-12-13_spolocny-zazitok_story.png",
+      "editable": "editable/2026-12-13_spolocny-zazitok_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4534194,
+      "sha256": "ee3ed88b18d0b4944a55334655716602654c5da093aac4a1454123ac8f663a99",
+      "source": {
+        "file": "sources/2026-12-13_spolocny-zazitok_story.png",
+        "sha256": "f43742ecf7daaa57cec3246a90b1af559905ab239edee60630f43c8c330d8c40",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Máme stopu!",
+          "x": 81,
+          "y": 412,
+          "width": 521,
+          "height": 89,
+          "size": 84
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "format": "feed",
+      "file": "2026-12-17_darcek-zazitok_feed.png",
+      "editable": "editable/2026-12-17_darcek-zazitok_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3337577,
+      "sha256": "354e0940ac067d454d788536ac32d9b86e6920e6de2cdf8ae595b4d6f69aa973",
+      "source": {
+        "file": "sources/2026-12-17_darcek-zazitok_feed.png",
+        "sha256": "75b81b749468e3497a187a9426d8a15fc2dc76c39cdbfff7a42a9bd89936a7ce",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Najkrajší plán?",
+          "x": 81,
+          "y": 137,
+          "width": 503,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Byť spolu.",
+          "x": 82,
+          "y": 229,
+          "width": 226,
+          "height": 63,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2026-12-17",
+      "format": "story",
+      "file": "2026-12-17_darcek-zazitok_story.png",
+      "editable": "editable/2026-12-17_darcek-zazitok_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4438120,
+      "sha256": "bd2aba7904cec56a3c179c4e583b2e616011721e68937e78b1ef251a430b5f80",
+      "source": {
+        "file": "sources/2026-12-17_darcek-zazitok_story.png",
+        "sha256": "c3061cc1f08db12a98b1b4ee85a6c9e6260d359b2b8e14699cff82e9718d8efb",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Najkrajší plán?",
+          "x": 81,
+          "y": 387,
+          "width": 503,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Byť spolu.",
+          "x": 82,
+          "y": 480,
+          "width": 226,
+          "height": 63,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "format": "feed",
+      "file": "2026-12-21_vianocne-dobrodruzstvo_feed.png",
+      "editable": "editable/2026-12-21_vianocne-dobrodruzstvo_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3364584,
+      "sha256": "db4803147fdcf1c26ffedb8307fd8fcd905a010fab71f384b7ccf678cae276e4",
+      "source": {
+        "file": "sources/2026-12-21_vianocne-dobrodruzstvo_feed.png",
+        "sha256": "983ce15e3b375a558e9cf7adc83d6d3c95a9d2f6936c83c7ab7f617def6422b6",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Pod stromčekom",
+          "x": 81,
+          "y": 139,
+          "width": 579,
+          "height": 57,
+          "size": 71
+        },
+        {
+          "text": "čaká dobrodružstvo.",
+          "x": 83,
+          "y": 229,
+          "width": 470,
+          "height": 50,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2026-12-21",
+      "format": "story",
+      "file": "2026-12-21_vianocne-dobrodruzstvo_story.png",
+      "editable": "editable/2026-12-21_vianocne-dobrodruzstvo_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4468477,
+      "sha256": "eff1c836f4ac5d08280d2563eca8f01f13b938632dac905c011327ea012f3d7e",
+      "source": {
+        "file": "sources/2026-12-21_vianocne-dobrodruzstvo_story.png",
+        "sha256": "acfee5f1139d43881c834e0698863a59f727bf20298b376ee432c59fd7c3d15a",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Pod stromčekom",
+          "x": 81,
+          "y": 389,
+          "width": 579,
+          "height": 57,
+          "size": 71
+        },
+        {
+          "text": "čaká dobrodružstvo.",
+          "x": 83,
+          "y": 480,
+          "width": 470,
+          "height": 50,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "format": "feed",
+      "file": "2026-12-26_po-vianociach_feed.png",
+      "editable": "editable/2026-12-26_po-vianociach_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3403616,
+      "sha256": "69124aef43d8b9ae599833a013079d1c863dd04d0c3029b644196bd4fa1b5e32",
+      "source": {
+        "file": "sources/2026-12-26_po-vianociach_feed.png",
+        "sha256": "ce1821a521f5ae07c21007e4498844d21dd0cfe762aed4561113795017a259ee",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Darčeky rozbalené.",
+          "x": 81,
+          "y": 137,
+          "width": 655,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Záhada čaká.",
+          "x": 80,
+          "y": 229,
+          "width": 329,
+          "height": 51,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2026-12-26",
+      "format": "story",
+      "file": "2026-12-26_po-vianociach_story.png",
+      "editable": "editable/2026-12-26_po-vianociach_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4577150,
+      "sha256": "91b4216325a941210809ec6ff985e14695fdbea39937a0ea4be76b999f58e38e",
+      "source": {
+        "file": "sources/2026-12-26_po-vianociach_story.png",
+        "sha256": "421b6e4fc67b1715c2c6767ac0a9e81bd040a6981e65520694a5076ffc4b8c3e",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Darčeky rozbalené.",
+          "x": 81,
+          "y": 387,
+          "width": 655,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Záhada čaká.",
+          "x": 80,
+          "y": 480,
+          "width": 329,
+          "height": 51,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "format": "feed",
+      "file": "2026-12-30_papier-a-mobil_feed.png",
+      "editable": "editable/2026-12-30_papier-a-mobil_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3234678,
+      "sha256": "4c5499fc5d0c8cf65f8f483850b68955e4510ca94e8ab93470da19ea750d03ec",
+      "source": {
+        "file": "sources/2026-12-30_papier-a-mobil_feed.png",
+        "sha256": "26754b1129b92d69cead180f62dc6055244cb50d76bb757b29b3aaba57e6e1b6",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Papierové stopy.",
+          "x": 81,
+          "y": 137,
+          "width": 567,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Spoločný príbeh.",
+          "x": 85,
+          "y": 227,
+          "width": 379,
+          "height": 66,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2026-12-30",
+      "format": "story",
+      "file": "2026-12-30_papier-a-mobil_story.png",
+      "editable": "editable/2026-12-30_papier-a-mobil_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4593724,
+      "sha256": "02eda2689fa501268b2d52cf2a0c329eed453dea80c8a9d407742f545ab98931",
+      "source": {
+        "file": "sources/2026-12-30_papier-a-mobil_story.png",
+        "sha256": "52d33a4f74adae731bd8d73e991c7c8fe5da4bcff8b3238f864f50938e78334b",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Papierové stopy.",
+          "x": 81,
+          "y": 387,
+          "width": 567,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Spoločný príbeh.",
+          "x": 85,
+          "y": 478,
+          "width": 379,
+          "height": 66,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "format": "feed",
+      "file": "2027-01-03_novy-rok_feed.png",
+      "editable": "editable/2027-01-03_novy-rok_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3384309,
+      "sha256": "8c74152add24d730b0c4a4a001351e7eb0adfd80b29746a2ab68faa9693ccd32",
+      "source": {
+        "file": "sources/2027-01-03_novy-rok_feed.png",
+        "sha256": "168ed283688cee68eeab62aa16712d25db789fce8935cd7d0a72fc7a0e3a3f86",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Nový rok.",
+          "x": 81,
+          "y": 137,
+          "width": 313,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Nové spoločné aha!",
+          "x": 81,
+          "y": 225,
+          "width": 458,
+          "height": 65,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2027-01-03",
+      "format": "story",
+      "file": "2027-01-03_novy-rok_story.png",
+      "editable": "editable/2027-01-03_novy-rok_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4478303,
+      "sha256": "8114cd81b989068a7d782ce23245aa32f0e3bfb7e7f9a9b7b1098fb2d807a573",
+      "source": {
+        "file": "sources/2027-01-03_novy-rok_story.png",
+        "sha256": "01f23ed07546902a14124932f1b97a879a9b6b9b045c5e93d6144d891da299b9",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Nový rok.",
+          "x": 81,
+          "y": 387,
+          "width": 313,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Nové spoločné aha!",
+          "x": 81,
+          "y": 476,
+          "width": 458,
+          "height": 65,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "format": "feed",
+      "file": "2027-01-07_tajna-indicia_feed.png",
+      "editable": "editable/2027-01-07_tajna-indicia_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3378215,
+      "sha256": "1ddec16f360969dac7f942086877ff056c7e2fe293edac29240ea6af6dfbc0ef",
+      "source": {
+        "file": "sources/2027-01-07_tajna-indicia_feed.png",
+        "sha256": "d2631815f06bdc9386df07097d8e249ab4f69d341ea88ff89a9fddec21e0306b",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Čo sa skrýva",
+          "x": 78,
+          "y": 126,
+          "width": 426,
+          "height": 86,
+          "size": 71
+        },
+        {
+          "text": "medzi knihami?",
+          "x": 82,
+          "y": 225,
+          "width": 363,
+          "height": 52,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 864,
+          "y": 67,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2027-01-07",
+      "format": "story",
+      "file": "2027-01-07_tajna-indicia_story.png",
+      "editable": "editable/2027-01-07_tajna-indicia_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4317815,
+      "sha256": "3e97660d8a078d524465c3ca09d211d91ac92b248325c264e45d01df634c84a1",
+      "source": {
+        "file": "sources/2027-01-07_tajna-indicia_story.png",
+        "sha256": "707956ce4527a98abe788c36ce7c5f2f8631a71845b5b19fd20e72319273140d",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Čo sa skrýva",
+          "x": 78,
+          "y": 376,
+          "width": 426,
+          "height": 86,
+          "size": 71
+        },
+        {
+          "text": "medzi knihami?",
+          "x": 82,
+          "y": 476,
+          "width": 363,
+          "height": 52,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 864,
+          "y": 309,
+          "size": 130
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "format": "feed",
+      "file": "2027-01-10_rodina-v-hre_feed.png",
+      "editable": "editable/2027-01-10_rodina-v-hre_feed.svg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 3353354,
+      "sha256": "3f65dc1200ddb9e2f317b808dadbda552fa82f9a29fc7fcc3e04b0d323144141",
+      "source": {
+        "file": "sources/2027-01-10_rodina-v-hre_feed.png",
+        "sha256": "ff343eb6755f140409b76cfed1200198757dd6fd6184acd78b3e6539da0b1ed5",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "ratioNormalization": 0.0003566333808844302
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 80,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Najlepší tím?",
+          "x": 81,
+          "y": 137,
+          "width": 444,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Ten váš.",
+          "x": 88,
+          "y": 232,
+          "width": 179,
+          "height": 49,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 660,
+          "y": 60,
+          "size": 118
+        },
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 778,
+          "y": 66,
+          "size": 115
+        },
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 894,
+          "y": 59,
+          "size": 111
+        }
+      ],
+      "storyLinkSticker": null
+    },
+    {
+      "date": "2027-01-10",
+      "format": "story",
+      "file": "2027-01-10_rodina-v-hre_story.png",
+      "editable": "editable/2027-01-10_rodina-v-hre_story.svg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 4671841,
+      "sha256": "3bf0fe81fa4b70ae98caba92b579febf219cc6ed2cab6057f87e90a61042670b",
+      "source": {
+        "file": "sources/2027-01-10_rodina-v-hre_story.png",
+        "sha256": "7744f9f4712ef616dc03c99580dbd033e8e9597f31002554511b7c1fb05b5fa8",
+        "dimensions": [
+          941,
+          1672
+        ],
+        "ratioNormalization": 0.0005316321105794941
+      },
+      "textBounds": [
+        {
+          "text": "Pixelkovia",
+          "x": 121,
+          "y": 321,
+          "width": 176,
+          "height": 28,
+          "size": 36
+        },
+        {
+          "text": "Najlepší tím?",
+          "x": 81,
+          "y": 387,
+          "width": 444,
+          "height": 75,
+          "size": 71
+        },
+        {
+          "text": "Ten váš.",
+          "x": 88,
+          "y": 483,
+          "width": 179,
+          "height": 49,
+          "size": 71
+        }
+      ],
+      "mascots": [
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/piko-peeking.png",
+          "sha256": "20694fe766bf500a009fe79e735275576e728b916a38f238ab4377e0a177d9ee",
+          "x": 660,
+          "y": 308,
+          "size": 118
+        },
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/guardy-sitting.png",
+          "sha256": "9a22cecf0a837e1638251e2fcf0cbb68af435e7ba3b64c42e9b785ae06933cba",
+          "x": 778,
+          "y": 315,
+          "size": 115
+        },
+        {
+          "source": "assets/social/concepts-2026-11-26-room-v2/sources/mascots/pixi-seated.png",
+          "sha256": "87049b6cb478a7ed7bdb26793476fd373bf0f72ac0efe6eacc143fb870a48a23",
+          "x": 894,
+          "y": 308,
+          "size": 111
+        }
+      ],
+      "storyLinkSticker": {
+        "x": 270,
+        "y": 1500,
+        "width": 540,
+        "height": 120
+      }
+    }
+  ]
+}
