@@ -11,11 +11,11 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   await page.goto(server.url+'/admin/login');await page.locator('#password').fill(server.adminPassword);await page.locator('#login-button').click();await page.waitForURL(url=>url.pathname==='/admin');
   await page.locator('#external-links a[href$="/admin/vouchers"]').waitFor({state:'attached'});
   await page.goto(server.url+'/admin/vouchers');await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));});
-  assert.deepEqual(await page.locator('.code').allTextContents(),['KOVO','SANDY','ROSOS']);assert.equal(await page.locator('.blank').innerText(),'');
+  assert.deepEqual(await page.locator('.code').allTextContents(),['XN8ZH5', 'JU3BA4', 'WSU5M7', 'J2GSF2']);assert.equal(await page.locator('.quarter').count(),4);
   const pdf=await context.request.get(server.url+'/admin/vouchers.pdf');assert.equal(pdf.status(),200);assert.match(pdf.headers()['cache-control'],/private, no-store/);assert.match(pdf.headers()['content-type'],/application\/pdf/);
   assert.deepEqual(await pdf.body(),fs.readFileSync('assets/gift-vouchers/pixelkovia-darcekove-poukazy-A4.pdf'));
   for(const file of ['gift-vouchers.html','gift-vouchers.css','assets/gift-vouchers/pixelkovia-darcekove-poukazy-A4.pdf'])assert.ok(!fs.existsSync('dist/funnel/'+file));
-  const catalog=fs.readFileSync('dist/funnel/purchase-config.js','utf8');assert.doesNotMatch(catalog,/kovo|sandy|rosos/i);
+  const catalog=fs.readFileSync('dist/funnel/purchase-config.js','utf8');assert.doesNotMatch(catalog,/kovo|sandy|rosos|xn8zh5|ju3ba4|wsu5m7|j2gsf2/i);
   await page.emulateMedia({media:'print'});await page.locator('.a4').screenshot({path:'/tmp/pixelkovia-vouchers-authorized.png'});
   console.log('Voucher access passed: anonymous and paid customers denied, admin page/fonts/QR/PDF load, downloaded PDF matches, no codes in public catalog.');
  }finally{await browser.close();await server.mf.dispose();}

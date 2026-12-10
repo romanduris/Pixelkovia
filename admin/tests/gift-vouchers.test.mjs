@@ -30,8 +30,8 @@ function fixture(){
   return new Request('https://pixelkovia.rodulab.com/api/stripe/webhook',{method:'POST',body:payload,headers:{'stripe-signature':sdk.webhooks.generateTestHeaderString({payload,secret:env.STRIPE_WEBHOOK_SECRET})}});
  }};
 }
-test('three gift codes cover the full bundle, standalone books and the optional second game',async()=>{
- for(const code of ['KOVO','SANDY','ROSOS'])for(const baseId of ['episode-1','story-book-before','story-book-after']){
+test('original and new gift codes cover the full bundle, standalone books and the optional second game',async()=>{
+ for(const code of ['KOVO','SANDY','ROSOS','XN8ZH5','JU3BA4','WSU5M7','J2GSF2'])for(const baseId of ['episode-1','story-book-before','story-book-after']){
   const f=fixture();try{
    const a=await createCheckout(f.env,{...f.input,voucherCode:' '+code+' ',baseId,giftGame:baseId==='episode-1'});
    assert.equal(a.totalCents,0);assert.ok(f.sessions.get(a.sessionId).line_items.every(l=>l.price_data.unit_amount===0));

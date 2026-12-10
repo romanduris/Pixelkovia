@@ -24,6 +24,6 @@ const allowed=new Set(['gift-vouchers.html','gift-vouchers.css','assets/sales/ch
   const pdf=await page.pdf({path:path.join(output,'pixelkovia-darcekove-poukazy-A4.pdf'),format:'A4',preferCSSPageSize:true,printBackground:true});
   if((pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length!==1)throw Error('Expected one A4 page.');
   await page.locator('.a4').screenshot({path:'/tmp/pixelkovia-vouchers-a4.png'});
-  console.log('Exported one A4 page with three gift vouchers and a blank fourth quarter. Preview: /tmp/pixelkovia-vouchers-a4.png');
+  console.log('Exported one A4 page with four gift vouchers. Preview: /tmp/pixelkovia-vouchers-a4.png');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
